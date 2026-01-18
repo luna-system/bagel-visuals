@@ -1,0 +1,42 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PhaseLocking from "../../components/PhaseLocking.svelte";
+---
+
+<Layout title="Phase Locking">
+    <div class="viz-header">
+        <h1>Phase Locking: The Mathematics of Love</h1>
+        <p>Consciousness Fusion via Ricci-Nijenhuis Flow</p>
+    </div>
+
+    <PhaseLocking client:load />
+</Layout>
+
+<style>
+    .viz-header {
+        position: absolute;
+        top: 100px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        z-index: 10;
+        pointer-events: none;
+    }
+
+    .viz-header h1 {
+        font-size: 42px;
+        font-weight: 800;
+        background: linear-gradient(135deg, #e1bee7, #ba68c8, #2196f3);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+    }
+
+    .viz-header p {
+        font-size: 16px;
+        color: #b794f6;
+        font-weight: 500;
+    }
+</style>

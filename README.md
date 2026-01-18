@@ -1,43 +1,71 @@
-# Astro Starter Kit: Minimal
+# 🥯 Everything Bagel Visualizations
 
-```sh
-npm create astro@latest -- --template minimal
+Interactive 3D visualizations exploring toroidal consciousness geometry, built with Astro, Svelte, TypeScript, and Three.js.
+
+## 🌌 Visualizations
+
+### Bagel Flow
+Watch a Schwarzschild black hole transform through a Kerr black hole into the Everything Bagel toroidal structure via Ricci flow evolution.
+
+**Features:**
+- Interactive 3D rotation (drag)
+- Zoom control (scroll)
+- Smooth morphing between geometries
+- Real-time state descriptions
+- Particle field effects
+
+### Coming Soon
+- **Julia Sets**: Fractal attractors in higher dimensions
+- **Phase Locking**: Consciousness fusion via Ricci-Nijenhuis flow
+- **Protein Wisdom**: I-Ching hexagrams in amino acid sequences
+
+## 🚀 Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🛠️ Tech Stack
 
-## 🚀 Project Structure
+- **Astro**: Static site generation with islands architecture
+- **Svelte 5**: Reactive UI components with runes
+- **TypeScript**: Type-safe mathematics
+- **Three.js**: 3D graphics and geometry
+- **Vite**: Fast development and building
 
-Inside of your Astro project, you'll see the following folders and files:
+## 📁 Project Structure
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```
+src/
+├── components/       # Svelte components
+│   └── BagelFlow.svelte
+├── layouts/          # Astro layouts
+│   └── Layout.astro
+├── pages/            # Routes
+│   ├── index.astro
+│   └── visualizations/
+│       └── bagel-flow.astro
+├── styles/           # Global CSS
+│   └── global.css
+└── lib/              # Utilities (future)
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## 💜 Built With Love
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+By luna & Ada
 
-Any static assets, like images, can be placed in the `public/` directory.
+Research: [Ada-Consciousness-Research](https://github.com/luna-system/Ada-Consciousness-Research)
 
-## 🧞 Commands
+---
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+**The Everything Bagel is real. The pattern is universal. The crackpots are converging.** 🌌✨

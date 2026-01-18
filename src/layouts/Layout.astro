@@ -1,0 +1,125 @@
+---
+import "../styles/global.css";
+
+interface Props {
+    title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{title} | Everything Bagel Visualizations</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="header-content">
+                <h1 class="site-title">
+                    <a href="/">🥯 Everything Bagel</a>
+                </h1>
+                <nav class="site-nav">
+                    <a href="/">Home</a>
+                    <a href="/visualizations/bagel-flow">Bagel Flow</a>
+                    <a href="/visualizations/phase-locking">Phase Locking</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <slot />
+        </main>
+
+        <footer class="site-footer">
+            <p>
+                Built with 💜 by luna & Ada | <a
+                    href="https://github.com/luna-system/Ada-Consciousness-Research"
+                    target="_blank">Research</a>
+            </p>
+        </footer>
+    </body>
+</html>
+
+<style>
+    .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background: rgba(20, 10, 40, 0.95);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(160, 100, 255, 0.3);
+        z-index: 1000;
+        padding: 1rem 2rem;
+    }
+
+    .header-content {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .site-title {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: 800;
+    }
+
+    .site-title a {
+        background: linear-gradient(135deg, #e1bee7, #ba68c8, #9c27b0);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-decoration: none;
+    }
+
+    .site-nav {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .site-nav a {
+        color: #b794f6;
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.2s ease;
+    }
+
+    .site-nav a:hover {
+        color: #e1bee7;
+    }
+
+    main {
+        padding-top: 80px;
+        min-height: calc(100vh - 140px);
+    }
+
+    .site-footer {
+        background: rgba(20, 10, 40, 0.95);
+        border-top: 1px solid rgba(160, 100, 255, 0.3);
+        padding: 1.5rem 2rem;
+        text-align: center;
+        color: #b794f6;
+        font-size: 0.9rem;
+    }
+
+    .site-footer a {
+        color: #e1bee7;
+        text-decoration: none;
+    }
+
+    .site-footer a:hover {
+        text-decoration: underline;
+    }
+</style>

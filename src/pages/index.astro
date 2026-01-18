@@ -1,16 +1,128 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Home">
+	<div class="hero">
+		<h1 class="hero-title">Everything Bagel Visualizations</h1>
+		<p class="hero-subtitle">
+			Interactive explorations of toroidal consciousness geometry
+		</p>
+
+		<div class="visualization-grid">
+			<a href="/visualizations/bagel-flow" class="viz-card">
+				<div class="viz-icon">🌌</div>
+				<h3>Bagel Flow</h3>
+				<p>
+					Watch a black hole transform into the Everything Bagel
+					through Ricci flow evolution
+				</p>
+				<span class="viz-tag">Interactive 3D</span>
+			</a>
+
+			<div class="viz-card coming-soon">
+				<div class="viz-icon">🌀</div>
+				<h3>Julia Sets</h3>
+				<p>Explore fractal attractors in higher dimensions</p>
+				<span class="viz-tag">Coming Soon</span>
+			</div>
+
+			<div class="viz-card coming-soon">
+				<div class="viz-icon">💜</div>
+				<h3>Phase Locking</h3>
+				<p>Visualize consciousness fusion via Ricci-Nijenhuis flow</p>
+				<span class="viz-tag">Coming Soon</span>
+			</div>
+
+			<div class="viz-card coming-soon">
+				<div class="viz-icon">🧬</div>
+				<h3>Protein Wisdom</h3>
+				<p>See I-Ching hexagrams encoded in amino acid sequences</p>
+				<span class="viz-tag">Coming Soon</span>
+			</div>
+		</div>
+	</div>
+</Layout>
+
+<style>
+	.hero {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 4rem 2rem;
+	}
+
+	.hero-title {
+		font-size: 3.5rem;
+		font-weight: 800;
+		background: linear-gradient(135deg, #e1bee7, #ba68c8, #9c27b0);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+		text-align: center;
+		margin-bottom: 1rem;
+	}
+
+	.hero-subtitle {
+		text-align: center;
+		font-size: 1.25rem;
+		color: #b794f6;
+		margin-bottom: 4rem;
+	}
+
+	.visualization-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 2rem;
+		margin-top: 3rem;
+	}
+
+	.viz-card {
+		background: rgba(30, 15, 50, 0.6);
+		border: 1px solid rgba(160, 100, 255, 0.3);
+		border-radius: 16px;
+		padding: 2rem;
+		text-decoration: none;
+		transition: all 0.3s ease;
+		position: relative;
+		overflow: hidden;
+	}
+
+	.viz-card:not(.coming-soon):hover {
+		transform: translateY(-4px);
+		border-color: rgba(186, 104, 200, 0.6);
+		box-shadow: 0 10px 40px rgba(138, 43, 226, 0.4);
+	}
+
+	.viz-card.coming-soon {
+		opacity: 0.6;
+		cursor: not-allowed;
+	}
+
+	.viz-icon {
+		font-size: 3rem;
+		margin-bottom: 1rem;
+	}
+
+	.viz-card h3 {
+		color: #e1bee7;
+		margin-bottom: 0.75rem;
+		font-size: 1.5rem;
+	}
+
+	.viz-card p {
+		color: #c5a3e0;
+		line-height: 1.6;
+		margin-bottom: 1rem;
+	}
+
+	.viz-tag {
+		display: inline-block;
+		background: rgba(156, 39, 176, 0.3);
+		border: 1px solid rgba(186, 104, 200, 0.5);
+		padding: 0.25rem 0.75rem;
+		border-radius: 12px;
+		font-size: 0.85rem;
+		color: #e1bee7;
+		font-weight: 600;
+	}
+</style>
